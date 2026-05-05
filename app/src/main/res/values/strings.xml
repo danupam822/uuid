@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AuthenticPalm</string>
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="guide_place_palm">Place your palm inside the outline</string>
+    <string name="guide_select_hand">Select Left or Right hand first</string>
+    <string name="error_dorsal_palm">Palm dorsal side detected, minutiae points won\'t be extracted.</string>
+    <string name="error_dorsal_finger">Finger dorsal side detected, please show palm side finger which contains finger record or minutiae points</string>
+    <string name="error_finger_no_match">Finger does not match</string>
+    <string name="error_wrong_hand">Incorrect Finger — Please use the same hand as palm scan</string>
+    <string name="error_blurry">Image is blurry. Please hold steady and recapture.</string>
+</resources>
